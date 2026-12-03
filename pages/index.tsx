@@ -35,11 +35,11 @@ const Home: NextPage = ({ postsData }: any) => {
       <Head>
         <title>{siteTitle}</title>
       </Head>
-      <HomeHero /> 
+      <HomeHero />
       <FeaturedProjects id="projects" />
       <HomeAbout />
-     <Skills />
-      <FeaturedPosts postData={postsData} />
+      <Skills />
+      {postsData.length > 0 && <FeaturedPosts postData={postsData} />}
     </>
   )
 }

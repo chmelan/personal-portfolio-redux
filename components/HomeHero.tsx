@@ -9,15 +9,14 @@ export default function HomeHero() {
       <div className="mx-auto grid w-full max-w-screen-xl  gap-16  p-6 md:grid-cols-2 md:gap-0">
         <div className="flex flex-col items-start justify-center gap-6">
           <h1 className="  text-4xl font-bold text-neutral-900 md:text-7xl ">
-            I’m a curious{' '}
-            <span className="text-gradient-no-hover block md:inline">
-              full stack developer
-            </span>{' '}
-            <br className="hidden md:inline" /> who can’t stop tinkering.
+            I’m a{' '}
+            <span className="text-gradient-no-hover">support engineer</span>{' '}
+            who builds the tools that make support better.
           </h1>
           <p className=" text-xl text-neutral-600 md:text-2xl ">
-            I build full stack applications with React, Tailwind CSS, and Node
-            JS.
+            After years on enterprise escalations at ClickUp, specialising in
+            SSO, automations and AI, I build integrations and AI agents that
+            save support teams hours every week.
           </p>
           <div className="flex flex-col gap-4 md:flex-row">
             <Button content="View projects" href="#projects" />

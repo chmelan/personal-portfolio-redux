@@ -1,6 +1,5 @@
 import ProjectCard from './ProjectCard'
 import { featuredProjects } from '../lib/projects.js'
-import Image from 'next/image'
 
 interface FeaturedProjectsProps {
   id?: string
@@ -16,46 +15,12 @@ export default function FeaturedProjects(props: FeaturedProjectsProps) {
             FEATURED PROJECTS
           </h2>
           <p className=" text-4xl font-bold text-neutral-900 md:text-6xl ">
-            Check out my favorite work below!
+            Tools I've built and the problems they solved.
           </p>
         </div>
 
-        {/* projects grid */}
-
-        <ul className=" hidden h-[40em] w-full gap-4 md:grid   lg:grid-cols-12">
-          <li className="gradient-background-opposite relative h-full rounded-xl md:col-span-3 md:row-span-2">
-            <Image
-              src="/images/apm-transparent.png"
-              alt="Alchemy Property Management Screenshots"
-              layout="fill"
-              objectFit="cover"
-            />
-          </li>
-          <li className="gradient-background-opposite relative rounded-xl md:col-span-6 md:row-span-2">
-            <Image
-              src="/images/ns-transparent.png"
-              alt="Nik Sparlin Portfolio Screenshots"
-              layout="fill"
-            />
-          </li>
-          <li className="gradient-background-opposite relative rounded-xl md:col-span-3 md:row-span-1">
-            <Image
-              src="/images/cc-transparent.png"
-              alt="Christmas Champs Screenshots"
-              layout="fill"
-            />
-          </li>
-          <li className="gradient-background-opposite relative rounded-xl md:col-span-3 md:row-span-1">
-            <Image
-              src="/images/mn-transparent.png"
-              alt="Minders Nursery Screenshots"
-              layout="fill"
-            />
-          </li>
-        </ul>
-
         {/* featured projects */}
-        <ul className="grid gap-4 ">
+        <ul className="grid w-full gap-8">
           {featuredProjects.map((featuredProject, i) => {
             return (
               <ProjectCard
