@@ -8,7 +8,7 @@ type DashboardLayoutProps = {
   children: React.ReactNode
 }
 
-export const siteTitle = 'Nick Chmela | Full Stack Developer'
+export const siteTitle = 'Nick Chmela | Support Engineer'
 
 export default function DashboardLayout({ children }: DashboardLayoutProps) {
   const [hues, setHues] = useState({
@@ -44,7 +44,7 @@ export default function DashboardLayout({ children }: DashboardLayoutProps) {
       <Head>
         <meta
           name="description"
-          content="Hi, I'm Nick! I'm a full stack developer who can't stop tinkering."
+          content="Hi, I'm Nick! I'm a support engineer who builds the tools that make support better."
         />
         <meta
           property="og:image"

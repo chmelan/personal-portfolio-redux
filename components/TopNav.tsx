@@ -14,7 +14,8 @@ const navigation = [
   // { name: 'About', href: '/about' },
   // { name: 'Projects', href: '/projects' },
   { name: 'Resume', href: '/Nick Chmela Resume.docx', external: true },
-  { name: 'Writing', href: '/posts' },
+  // Re-enable once there are posts in /posts
+  // { name: 'Writing', href: '/posts' },
   { name: 'Contact', href: '/contact' },
 ]
 

@@ -49,7 +49,7 @@ export default function Footer() {
           </div>
 
           <p className="text-center  text-sm text-neutral-400">
-            &copy; 2022 Nick Chmela<span className="md:hidden"> | </span>
+            &copy; {new Date().getFullYear()} Nick Chmela<span className="md:hidden"> | </span>
             <br className="hidden md:inline" />
             Made with ❤️ by me.
           </p>

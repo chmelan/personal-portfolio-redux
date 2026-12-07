@@ -11,6 +11,10 @@ import {
   FaDesktop,
   FaCodeBranch,
   FaLinux,
+  FaHeadset,
+  FaKey,
+  FaRobot,
+  FaPlug,
 } from 'react-icons/fa'
 import {
   SiTailwindcss,
@@ -18,9 +22,45 @@ import {
   SiMongodb,
   SiExpress,
   SiTypescript,
+  SiZendesk,
+  SiSalesforce,
+  SiZapier,
 } from 'react-icons/si'
 import { DiJavascript1 } from 'react-icons/di'
 import Skill from './Skill'
+
+const supportSkills = [
+  {
+    name: 'SSO / SAML',
+    color: 'fill-[#f5a623]',
+    Icon: FaKey,
+  },
+  {
+    name: 'Zendesk',
+    color: 'fill-[#ffffff]',
+    Icon: SiZendesk,
+  },
+  {
+    name: 'Salesforce',
+    color: 'fill-[#00a1e0]',
+    Icon: SiSalesforce,
+  },
+  {
+    name: 'Zapier',
+    color: 'fill-[#ff4f00]',
+    Icon: SiZapier,
+  },
+  {
+    name: 'Webhooks',
+    color: 'fill-[#ffffff]',
+    Icon: FaPlug,
+  },
+  {
+    name: 'AI Agents',
+    color: 'fill-[#a78bfa]',
+    Icon: FaRobot,
+  },
+]
 
 const frontEndSkills = [
   {
@@ -111,11 +151,37 @@ export default function Skills() {
           MY SKILLS
         </h2>
         <p className=" text-4xl font-bold text-neutral-900 md:text-6xl ">
-          I&apos;m always learning something new!
+          Support engineering, backed by a developer&apos;s toolkit.
         </p>
       </div>
 
-      <ul className="grid gap-8 pl-[4px] md:grid-cols-2 lg:grid-cols-3">
+      <ul className="grid gap-8 pl-[4px] md:grid-cols-2">
+        <li className="gradient-background rounded-lg outline-offset-4  ">
+          <div className=" flex h-full w-full -translate-x-1 -translate-y-1 flex-col gap-4 rounded-lg bg-neutral-900 py-4 px-6 text-lg font-semibold text-white ">
+            <div className="flex items-end gap-4 border-b-2 border-neutral-700 pb-2">
+              <FaHeadset className="gradient-background h-12 w-12 rounded-xl fill-white p-2 md:h-20 md:w-20" />
+              <h3 className="text-2xl font-bold text-white md:text-3xl">
+                Support engineering
+              </h3>
+            </div>
+            <p className="  text-left font-normal text-neutral-300 ">
+              Enterprise Escalations, Integrations, Automations, Debugging
+            </p>
+            <ul className="grid grid-cols-2  gap-2 ">
+              {supportSkills.map((skill) => {
+                return (
+                  <Skill
+                    key={skill.name}
+                    name={skill.name}
+                    Icon={skill.Icon}
+                    color={skill.color}
+                  />
+                )
+              })}
+            </ul>
+          </div>
+        </li>
+
         <li className="gradient-background rounded-lg outline-offset-4  ">
           <div className=" flex h-full w-full -translate-x-1 -translate-y-1 flex-col gap-4 rounded-lg bg-neutral-900 py-4 px-6 text-lg font-semibold text-white ">
             <div className="flex items-end gap-4 border-b-2 border-neutral-700 pb-2">
